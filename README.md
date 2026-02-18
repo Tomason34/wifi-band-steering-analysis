@@ -46,6 +46,33 @@ Ping tests showed 0% packet loss and acceptable latency with normal Wi-Fi variab
 
 Router configuration showed SON (Self-Organizing Network) enabled, meaning the router steers devices between bands and may override client preference.
 
+
+Location Comparison Analysis
+
+Good Room
+RSSI: ~ -52 dBm
+Signal: ~ 86%
+Latency range: 5–133 ms
+Average latency: ~41 ms
+Notable jitter spike observed
+
+Bad Room
+RSSI: ~ -60 dBm
+Signal: ~ 81%
+Latency range: 11–39 ms
+Average latency: ~16 ms
+Stable latency distribution
+
+Interpretation
+
+Despite stronger signal strength in the “Good” room, latency variability was higher due to transient jitter spikes.
+The “Bad” room demonstrated slightly weaker signal strength but more stable latency.
+
+Conclusion:
+Signal strength alone does not determine performance. Jitter and interference on 2.4 GHz can cause temporary variability independent of RSSI.
+
+
+
 Risk Notes
 
 Changing the adapter “Preferred Band” setting affects only the local laptop and may cause a brief reconnect, but does not modify router firmware or impact other devices.
@@ -53,3 +80,11 @@ Changing the adapter “Preferred Band” setting affects only the local laptop 
 Conclusion
 
 The behavior observed was consistent with normal Wi-Fi variability (jitter) on 2.4 GHz and band steering behavior, not a security compromise. The network was considered operationally stable, so SON was left enabled.
+Location Comparison Analysis
+
+
+
+The “Bad” room demonstrated slightly weaker signal strength but more stable latency.
+
+Conclusion:
+Signal strength alone does not determine performance. Jitter and interference on 2.4 GHz can cause temporary variability independent of RSSI.
